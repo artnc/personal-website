@@ -90,7 +90,28 @@ assign featured_posts = site.posts | where_exp: 'x', 'x.tags contains
           tag === "all" || $tr.dataset.tags.split(" ").includes(tag)
         );
       }
+
+      // Sync tag to URL query param without adding a history entry
+      const url = new URL(location.href);
+      if (tag === "all") {
+        url.searchParams.delete("tag");
+      } else {
+        url.searchParams.set("tag", tag.toLowerCase());
+      }
+      history.replaceState(null, "", url);
     });
+
+    // Apply initial tag filter from URL query param
+    const initialTag = new URLSearchParams(location.search)
+      .get("tag")
+      ?.toLowerCase();
+    const $matchedOption =
+      initialTag &&
+      [...$tagSelect.options].find(o => o.value.toLowerCase() === initialTag);
+    if ($matchedOption) {
+      $tagSelect.value = $matchedOption.value;
+      $tagSelect.dispatchEvent(new Event("change"));
+    }
 
     // Implement sort dropdown
     const $tbody = $("main tbody");
