@@ -139,7 +139,7 @@ document.fonts.ready.then(() => {
   mergeObjects({
     animation: false,
     color: "#c8c8c8",
-    font: { family: "Open Sans, sans-serif" },
+    font: { family: "'IBM Plex Sans', sans-serif" },
     plugins: {
       legend: { display: false },
       title: { display: true },
