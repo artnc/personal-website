@@ -12,8 +12,9 @@ layout: null
     <language>en-us</language>
     <pubDate>{{ site.time | date: time_format }}</pubDate>
     <lastBuildDate>{{ site.time | date: time_format }}</lastBuildDate>
-    {% for post in site.posts limit:20 %}
-      {% if post.layout == "post" %}
+    {% comment %}Filter before limiting so that skipped posts don't count toward the limit{% endcomment %}
+    {% assign posts = site.posts | where_exp: "p", "p.layout == 'post' and p.hidden != true" %}
+    {% for post in posts limit:20 %}
       <item>
         <title>{{ post.title }}</title>
         <link>{{ site.url }}{{ post.url }}</link>
@@ -33,7 +34,6 @@ layout: null
             | replace: '__RELATIVE_PROTOCOL__', '="//'
         }}]]></description>
       </item>
-      {% endif %}
     {% endfor %}
   </channel>
 </rss>
