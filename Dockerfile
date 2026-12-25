@@ -10,7 +10,7 @@ RUN apk add --no-cache \
     nodejs \
     npm \
     openssh \
-    pngcrush \
+    oxipng \
     python3 \
     rsync \
     ruby-dev \

@@ -10,3 +10,14 @@ repos:
       - id: splinter
         args:
           - scripts/splinter-rules.txt
+  - repo: local
+    hooks:
+      - id: oxipng
+        name: Optimize PNGs
+        entry: >-
+          sh -eu -c 'docker run --rm -u "$(id -u):$(id -g)"
+          -v "${PWD}:/code" "$(docker build -q -t artnc/personal-website .)"
+          oxipng -o 4 --strip safe -- "${@}"' --
+        language: system
+        require_serial: true
+        types: [png]
