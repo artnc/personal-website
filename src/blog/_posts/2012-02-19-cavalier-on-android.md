@@ -1,7 +1,7 @@
 ---
 description: A detailed guide for connecting an Android device to the University of Virginia's secure wireless network, cavalier.
 tags: How-to Linux
-title: How to Connect Android to UVa's Cavalier Network
+title: How to connect Android to UVa's Cavalier network
 ---
 
 This method takes about five minutes and has been confirmed by several people to work, despite the lack of official Android support from [ITS](http://its.virginia.edu/mobile/android.html#wireless).

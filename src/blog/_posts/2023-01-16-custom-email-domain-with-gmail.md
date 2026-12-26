@@ -1,7 +1,7 @@
 ---
 ogimage: /img/gmail-from.png
 tags: How-to
-title: How to Use a Custom Email Domain with Gmail
+title: How to use a custom email domain with Gmail
 ---
 
 Here's exactly what I did to set up my own `firstname@lastname.com` email address in Gmail, allowing me to seamlessly use that new address with my existing Gmail account:

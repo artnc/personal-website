@@ -2,7 +2,7 @@
 description: How I've fully automated downloading, editing, and tagging my pickleball videos
 ogimage: /img/pickleball-contact-sheet.jpg
 tags: AI Code How-to Linux
-title: Automated Pickleball Highlights
+title: Automated pickleball highlights
 ---
 
 Both of the pickleball establishments I frequent, [Pickle1](https://pickle1.com/) and [CityPickle](https://www.city-pickle.com/), have camera systems that let you press a button to save a video recording of the last 25 seconds.

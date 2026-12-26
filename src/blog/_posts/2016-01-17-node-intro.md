@@ -1,6 +1,6 @@
 ---
 tags: Code
-title: Simple Intro to Node.js, npm, and webpack
+title: Simple intro to Node.js, npm, and webpack
 ---
 
 > This post was originally written for fellow [Duolingo](https://www.duolingo.com/) employees and therefore assumes that the reader is familiar with Python.

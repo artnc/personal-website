@@ -1,6 +1,6 @@
 ---
 tags: Music
-title: Get a Guitalele Already
+title: Get a guitalele already
 ---
 
 The [guitalele](https://en.wikipedia.org/wiki/Guitalele) is a miniature guitar built like a ukulele, and it should be your next&mdash;or even first&mdash;musical instrument.

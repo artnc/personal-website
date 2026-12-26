@@ -1,7 +1,7 @@
 ---
 ogimage: /img/contactless-chip.jpg
 tags: How-to
-title: How to Disable Contactless Payment on a Credit Card
+title: How to disable contactless payment on a credit card
 ---
 
 An exercise in hyperoptimizing my daily life.

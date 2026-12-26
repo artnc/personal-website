@@ -1,7 +1,7 @@
 ---
 description: My first non-trivial programs.
 tags: Code
-title: Calculator Blackjack and Simon
+title: Calculator blackjack and Simon
 ---
 
 Here are the first two programs I ever wrote. Before discovering "real" computer programming, I used to be pretty big into the graphing calculator scene.

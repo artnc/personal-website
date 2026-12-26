@@ -2,7 +2,7 @@
 description: I just spent 34 days walking the Camino de Santiago, a medieval pilgrimage route that runs 800 km across Spain.
 ogimage: /img/camino-village.jpg
 tags: Featured
-title: The Camino de Santiago in a Million Easy Steps
+title: The Camino de Santiago in a million easy steps
 ---
 
 I just spent 34 days walking the [Camino de Santiago](https://en.wikipedia.org/wiki/Camino_de_Santiago), a medieval pilgrimage route that starts in France and runs 800 km across Spain to the tomb of St. James the Apostle in Santiago de Compostela. This UNESCO-recognized tradition began 1200 years ago and is now undertaken, at least in part, by around half a million people every year.

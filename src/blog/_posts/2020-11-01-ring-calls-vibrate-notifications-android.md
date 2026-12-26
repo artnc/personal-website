@@ -1,6 +1,6 @@
 ---
 tags: How-to Linux
-title: How to Ring Calls and Vibrate Notifications on Android
+title: How to ring calls and vibrate notifications on Android
 ---
 
 I want calls to ring audibly, and I want notifications to vibrate silently.

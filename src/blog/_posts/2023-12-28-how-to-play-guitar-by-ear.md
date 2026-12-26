@@ -1,7 +1,7 @@
 ---
 ogimage: /img/how-to-play-guitar-by-ear-slap.png
 tags: How-to Music
-title: How to Play Guitar by Ear
+title: How to play guitar by ear
 ---
 
 While noodling around on guitar as the year wraps up, I thought of the song [_Auld Lang Syne_](https://www.youtube.com/watch?v=Aop6YF1Xqqg) and&mdash;to my pleasant surprise&mdash;banged out a fully formed fingerstyle arrangement in one go.

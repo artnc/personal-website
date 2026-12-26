@@ -1,6 +1,6 @@
 ---
 description: Find the simplest possible ratio that corresponds to a given percentage or decimal.
-title: Simplest Fractions Per Percentage
+title: Simplest fractions per percentage
 ---
 
 When you see a statistic such as "75% of reviewers liked this movie", you can't help but wonder whether there were only four reviewers.

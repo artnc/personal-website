@@ -1,6 +1,6 @@
 ---
 tags: How-to
-title: How to Officiate a Wedding in New York City
+title: How to officiate a wedding in New York City
 ---
 
 Last week I emceed my friends' wedding as a [one-day marriage officiant](https://www.cityclerk.nyc.gov/content/one-day-marriage-officiant-license). Here's a condensed, plain-English outline of exactly what needs to happen for that.
