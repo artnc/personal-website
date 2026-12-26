@@ -545,21 +545,4 @@ Emulator: libGL error: unable to load driver: i965_dri.so
 
 ## My setup
 
-On all Arch installations:
-
-```shell
-pacman -S bc cronie curl fzf git htop jq keepassxc man-db micro ncdu openssh pacman-contrib rclone reflector ripgrep rsync syncthing tailscale tmux unzip wget zsh zsh-syntax-highlighting
-# Also yay: https://github.com/Jguer/yay?tab=readme-ov-file#binary
-```
-
-On graphical Arch installations:
-
-```shell
-pacman -S alacritty dex dmenu docker docker-compose ffmpeg firefox gimp i3-wm i3blocks i3blocks-contrib-git i3status imagemagick mpv network-manager-applet numlockx pacgraph pipewire pipewire-alsa pipewire-pulse visual-studio-code-bin wireplumber xarchiver xbindkeys xclip xorg-server xorg-xinit xorg-xset xpra xsecurelock xss-lock zip
-# Formerly XFCE4 / xfce4-goodies
-pacman -S ristretto thunar thunar-archive-plugin xfce4-clipman-plugin xfce4-power-manager xfce4-screenshooter
-# For GTK dark theme (also set `GTK_THEME=Adwaita-dark` in /etc/environment)
-pacman -S gnome-themes-extra gnome-themes-extra-gtk2 adwaita-qt5-git adwaita-qt6-git
-```
-
-[My .zshrc and other dotfiles](https://github.com/artnc/dotfiles)
+See [`install.sh`](https://github.com/artnc/dotfiles/blob/master/install.sh) in my [dotfiles repo](https://github.com/artnc/dotfiles) for my current package lists, systemd services, and configs.
