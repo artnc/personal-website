@@ -29,8 +29,8 @@ external_posts:
 
 {% assign all_posts = site.posts | where: 'layout', 'post' | where_exp: 'x',
 'x.hidden != true' | concat: page.external_posts | sort: 'date' | reverse %} {%
-assign featured_posts = site.posts | where_exp: 'x', 'x.tags contains
-"Featured"' %}
+assign featured_posts = all_posts | where_exp: 'x', 'x.tags contains "Featured"'
+%}
 
 <p class="featured">
   {% for post in featured_posts %}
@@ -45,11 +45,13 @@ assign featured_posts = site.posts | where_exp: 'x', 'x.tags contains
     <option value="all" selected="selected">
       All posts ({{ all_posts | size }})
     </option>
-    {% for tag in site.tags %}
-    <option value="{{ tag[0] }}">
-      {{ tag[0] }} posts ({{ tag[1] | size }})
+    {% for tag in site.tags %} {% assign tag_name = tag[0] %} {% assign
+    tag_count = all_posts | where_exp: 'x', 'x.tags contains tag_name' | size %}
+    {% if tag_count > 0 %}
+    <option value="{{ tag_name }}">
+      {{ tag_name }} posts ({{ tag_count }})
     </option>
-    {% endfor %}
+    {% endif %} {% endfor %}
     <option value="External">
       External posts ({{ page.external_posts | size }})
     </option>

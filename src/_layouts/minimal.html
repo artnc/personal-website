@@ -4,6 +4,8 @@
     <meta charset="utf-8" />
     {% if page.description != null %}
     <meta name="description" content="{{ page.description }}" />
+    {% endif %} {% if page.hidden == true %}
+    <meta name="robots" content="noindex" />
     {% endif %}
     <meta name="author" content="Art Chaidarun" />
     <title>
