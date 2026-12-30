@@ -1,0 +1,50 @@
+---
+description: View Art Chaidarun's free and busy times.
+head: |
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://whenimbusy.com">
+  <style>
+    html,
+    body {
+      background: #f8fafc;
+      height: 100%;
+      margin: 0;
+      overflow: hidden;
+    }
+    @media (prefers-color-scheme: dark) {
+      html,
+      body {
+        background: #0b1120;
+      }
+    }
+    iframe {
+      border: 0;
+      display: block;
+      height: 100%;
+      inset: 0;
+      position: fixed;
+      width: 100%;
+    }
+  </style>
+hidden: true
+layout: minimal
+sitemap: false
+title: Calendar
+---
+
+<iframe
+  id="calendar"
+  src="https://whenimbusy.com/c/AcdalzKYs76CmOS-cs-QMJwwlnwoGYKS_-7I4xpljH_z5DsB9E1b9LxEWNKMsm6kU96JgAv-uWq8S7ioD4Sh8zz8MmULfKZzwaigw1bc7oQ9KZAza_wYQrbGGxChJnXKeGaf6LGzCInVsB92UFM_jzPT-6MLJDBAMFLuKUPTDyb6uP3K1TX1A2fKh9Xi"
+  title="Art Chaidarun's availability"
+></iframe>
+<script>
+  (() => {
+    const $iframe = document.getElementById("calendar");
+    // Focus the iframe on load so that keyboard shortcuts work right away
+    $iframe.addEventListener("load", () => {
+      $iframe.focus();
+    });
+  })();
+</script>
